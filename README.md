@@ -1,7 +1,7 @@
 
 # APS_FAULT_DETECTION
 
-- This repository contains the code and Docker setup for APS Fault Detection. Follow the instructions below to download and run the Docker image and application.
+- This repository contains the code and Docker setup for APS Fault Detection. Follow the instructions below to download and run the Docker image and applications.
 
 - This model is created in modular form to acces each stage of training pipeline differently
 
